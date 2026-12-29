@@ -1,32 +1,39 @@
-
 # Lorenzo Pallotta
 
-## Full Stack Developer
+**Full Stack Developer & IT Infrastructure Engineer** · Rome, Italy
 
- [lorenzo.pallotta99@gmail.com](mailto:lorenzo.pallotta99@gmail.com)
- https://github.com/LorenzoPallotta
+I build business software, and I run the infrastructure it lives on. I currently lead the IT department at DS Group and I'm co-founder of [FindFields](https://findfields.it), a sports facility booking platform.
 
----
+[Email](mailto:lorenzo.pallotta99@gmail.com) · [findfields.it](https://findfields.it)
 
-##  Profile
+## What I work on
 
-Full stack software developer with solid experience in IT infrastructure management and backend systems.
-Specialized in the Python ecosystem and server administration, with advanced skills in virtualization (Proxmox) and system migrations.
+- **Business software:** an internal ERP, and the migration of legacy VB6 and web systems to a single .NET platform (C#, ASP.NET, JavaScript, PostgreSQL)
+- **Machine Learning:** a workforce allocation system built with CatBoost that cut scheduling time from ~30 minutes to under 3
+- **FindFields:** Flask and PostgreSQL backend on Azure with Docker, plus the Android app in Kotlin, live on Google Play
+- **Hardware and automation:** the control software of an astronomical observatory (Python, MySQL, Arduino) and a Raspberry Pi monitoring system with more than 30 infrared sensors
+- **Infrastructure:** Linux administration and Proxmox virtualization
 
----
+## Projects
 
-##  Technical Skills
+### [Hand Mouse](https://github.com/LorenzoPallotta/Hand_mouse)
 
-* **Python**
-* **SQL (SQL Server, PostgreSQL, MySQL)**
-* **Linux Administration**
-* **.NET / C#**
-* **Java**
-* **JavaScript**
+Control the mouse cursor with your hand, using only a webcam. A computer vision study project with palm tracking, click and drag gestures, jitter smoothing and rotation-invariant fist detection.
 
----
+`Python` `OpenCV` `MediaPipe` `PyAutoGUI`
 
-## Work in progress
+### Ql0 (work in progress)
 
--  I’m currently working on Ql0 a custom Linux operating system built with a focus on low-level control, efficiency, and modular design. Developed as a learning and experimentation project.
--  I’m currently learning LFS, BLFS
+A custom Linux operating system focused on low-level control, efficiency and modular design. I'm building it to learn, following LFS and BLFS.
+
+## Tech stack
+
+| Area | Tools |
+| --- | --- |
+| Languages | Python, C#, Kotlin, Java, JavaScript, SQL, C, HTML/CSS |
+| Frameworks | .NET, ASP.NET, Entity Framework, Flask |
+| Machine Learning | CatBoost, Scikit-Learn, PyTorch, OpenCV |
+| Databases | PostgreSQL, SQL Server, MySQL |
+| Cloud & DevOps | Azure, Docker, Git, GitHub Actions, Cloudflare |
+| Systems | Linux (Ubuntu), Bash, Proxmox, Windows Server |
+| Embedded & IoT | Arduino, Raspberry Pi, GPIO, serial communication |
